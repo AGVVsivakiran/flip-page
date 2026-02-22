@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip-Book</title>
+    <link rel="stylesheet" href="flip.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <input type="checkbox" id="checkbox-cover">
+    <input type="checkbox" id="checkbox-page1">
+    <input type="checkbox" id="checkbox-page2">
+    <input type="checkbox" id="checkbox-page3 ">
+    <div class="book">
+        <div class="cover">
+            <label for="checkbox-cover"></label>
+        </div>
+        <div class="page" id="page1">
+            <div class="front-page">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda doloribus culpa enim aperiam eos porro esse voluptates non, asperiores accusamus officia quo animi nobis recusandae eaque nisi quisquam voluptatem facilis neque, tenetur necessitatibus amet unde perspiciatis dolor? Sint pariatur unde quo, ab optio quisquam repellat voluptatum repellendus ipsum voluptate aut.</p>
+                    <label for="checkbox-page1" class="next"><i class="fa-solid fa-chevron-right"></i></label>                
+            </div>
+            <div class="back-page">
+                <img src="./team-1.jpg" alt="">
+                <label for="checkbox-page1" class="prev"><i class="fa-solid fa-chevron-left"></i></label>
+            </div>
+        </div>
+        <div class="page" id="page2">
+            <div class="front-page">
+                <h2>Page2</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda doloribus culpa enim aperiam eos porro esse voluptates non, asperiores accusamus officia quo animi nobis recusandae eaque nisi quisquam voluptatem facilis neque, tenetur necessitatibus amet unde perspiciatis dolor? Sint pariatur unde quo, ab optio quisquam repellat voluptatum repellendus ipsum voluptate aut.</p>
+                    <label for="checkbox-page2" class="next"><i class="fa-solid fa-chevron-right"></i></label>                
+            </div>
+            <div class="back-page">
+                <img src="./team-2.jpg" alt="">
+                <label for="checkbox-page2" class="prev"><i class="fa-solid fa-chevron-left"></i></label>
+            </div>
+        </div>
+        <div class="page" id="page3">
+            <div class="front-page">
+                <h2>Page3</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda doloribus culpa enim aperiam eos porro esse voluptates non, asperiores accusamus officia quo animi nobis recusandae eaque nisi quisquam voluptatem facilis neque, tenetur necessitatibus amet unde perspiciatis dolor? Sint pariatur unde quo, ab optio quisquam repellat voluptatum repellendus ipsum voluptate aut.</p>
+                    <label for="checkbox-page3" class="next"><i class="fa-solid fa-chevron-right"></i></label>                
+            </div>
+            <div class="back-page">
+                <img src="./team-3.jpg" alt="">
+                <label for="checkbox-page3" class="prev"><i class="fa-solid fa-chevron-left"></i></label>
+            </div>
+        </div>
+
+        <div class="back-cover"></div>
+    </div>
+</body>
+</html>
